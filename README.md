@@ -18,8 +18,3 @@ by Oriserve, which is built on
 - OpenAI's Whisper is licensed under the MIT License (`LICENSE-openai-whisper`).
 
 Neither Oriserve nor OpenAI is connected with Yappet or endorses it.
-
-## Fingerprint
-
-    size    574041195 bytes
-    sha256  9d877151b15cec1feb9110cfbc0a3162cf377bcc0ab1935174226f461cf60f13
