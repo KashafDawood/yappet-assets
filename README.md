@@ -1,6 +1,10 @@
-# Yappet assets
+# Yappet downloads
 
-The file Yappet downloads the first time it starts. It is attached to the release here.
+**To install Yappet**, open the [latest release](https://github.com/KashafDawood/yappet-assets/releases/latest)
+and follow the steps there.
+
+The release named "Assets v1" holds the file Yappet downloads by itself the first time it
+starts. You do not need to download it.
 
 ## What it is, and whose work it is
 
